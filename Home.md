@@ -9,3 +9,7 @@
 
 Aibolem bARIOჼleg's (I.bARdavelid3e's) Alternate Wiev & Also different open code concepts used in our research & d'bARgenetic remembaerung
 
+
+https://codepen.io/barionleg/pen/qEajPEN
+
+<img width="960" height="342" alt="image" src="https://github.com/user-attachments/assets/a566419e-e775-451a-afa8-961d1f0df688" />
