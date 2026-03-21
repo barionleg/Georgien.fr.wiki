@@ -39,7 +39,7 @@ Eller kanske Geospatial Orbit är ej så kallad "stargate"?
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/34af5b4f-9cb0-4536-8006-f3887fdf197e" />
 
-om PERFECTIRER, vilka kallas "prefectura" kommer vi snacka senare ... 
+om PERFECTIRER, vilka kallas "prefectuRA" kommer vi snacka senare ... 
 
 Rymdskydd kan stoppas på en gång och kometer och asteroider, med slutande orbiter kommer att ramlas ner, som i JÅPØИ; interesant vem kommer att säga att de är deras raketer eller kärnkraftsbomber? 
 
