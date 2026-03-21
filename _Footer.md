@@ -6,4 +6,3 @@ Könstitution = (Шёнституция меж половые Отсношени
 
 # [SKÅLLЯR₾ი](https://sv.wikipedia.org/wiki/Glasblåsning)
 
-<iframe width="1440" height="1080" frameborder="0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; web-share" allowfullscreen src="https://commons.wikimedia.org/wiki/File:Kosta-Boda_vinglas,_2018.webm?embedplayer=true" />
