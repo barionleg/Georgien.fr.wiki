@@ -1,5 +1,14 @@
 [Welcome to the Georgien.fr wiki!](https://github.com/barionleg/Georgien.fr/wiki/Home/)
 
+[Georgien.fr](https://georgien.fr/index.html)
+
+first steps after 15 years pause:
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3a49c2c7-123d-4ab5-b253-76f16c054b8b" />
+
+SjuÅTTA7 (enad d'BÅ℞g) 
+
+
 [fb.me/Georgien.fr](https://www.facebook.com/Georgien.fr)
 
 # Soon on AiR again:
