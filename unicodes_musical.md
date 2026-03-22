@@ -2,7 +2,7 @@
 
 # ○ [¦](https://toolstud.io/web/charmap.php?encoded=brvbar)
 
-not [emoji](https://emojidb.org/loup-emojis), just
+🗼 not [emoji](https://emojidb.org/loup-emojis) 🍃⃝⃤   , just
 
 musical symbols 4991 Rl = IR 1994 (dedicated to my first child & all the next in this life)
 
