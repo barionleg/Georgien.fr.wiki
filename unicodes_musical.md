@@ -6,6 +6,10 @@ musical symbols 4991 Rl = IR 1994 (dedicated to my first child & all the next in
 
 https://aibolem.github.io/unicodes/unicode.html#notes:~:text=%E1%A2%A9-,Musical%20Symbols,-4991%20Rl
 
+<img width="946" height="540" alt="image" src="https://github.com/user-attachments/assets/39cf9474-d3fd-4b91-a97a-09165bfb943c" />
+
+
+
 ```
 HTML character: ¦ = &brvbar; 
 
