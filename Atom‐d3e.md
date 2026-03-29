@@ -1,9 +1,12 @@
 [Welcome to the Atom-d3e wiki!](https://github.com/barionleg/Atom-d3e/wiki/Home/)
 
+# to run localt against CORSE rools in local browser, find how go to:  G:\AfterInstall or D:\KIM\K_Packard_Bell_253\AfterInstall
 
 materiell lokalt:  E:\Users\**\Desktop\pootable\ptable\ptable.com\wiki\compounds
 
 L:\Clones_github\Atom-d3e\Atom-d3e-main\Atom-d3e-main
+
+file:///G:/Clones_github/Atom-d3e/2/Atom-d3e-main/Atom-d3e-main/index.html
 
 [Speed of sound in air is 340 ms−1 and in water 1486ms−1. A bat emits ultrasonic sound of frequency 1000 kHz in air. If the sound meets a water surface, what is the wavelength of (a) the reflected sound, (b) the transmitted sound ? Speed of sound in air is 340 ms−1, and in water 1486 ms−1.](https://www.google.com/search?q=340+m.s%E2%88%921&sourceid=chrome&ie=UTF-8)
 
@@ -28,7 +31,7 @@ body {
   width: 100vw;
   height: 100vh;
 }
-body {
+body {ä
   background: linear-gradient(
     to right,
     white 0% 1%,
