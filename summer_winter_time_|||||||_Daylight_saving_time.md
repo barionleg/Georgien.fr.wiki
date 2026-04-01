@@ -1,4 +1,4 @@
-summer winter time Daylight saving time
+[summer winter time Daylight saving time](https://github.com/barionleg/Georgien.fr/wiki/summer_winter_time_%7C%7C%7C%7C%7C%7C%7C_Daylight_saving_time)
 
 
 summer_winter_time_|||||||_Daylight_saving_time
@@ -8,7 +8,9 @@ time/Date [Sun, Mar 29, 2026 – Sun, Oct 25, 2026 France](https://www.google.co
 
 
 
-𝅈♭𝄵 𝄠 𝄃𝄀𝄁𝄀𝄁𝄀𝄁𝄀𝄁𝄀𝄁𝄀𝄁𝄀𝄁𝄂 𝄎 ▏▎▍▌▋ ▊
+[𝅈♭𝄵 𝄠 𝄃𝄀𝄁𝄀𝄁𝄀𝄁𝄀𝄁𝄀𝄁𝄀𝄁𝄀𝄁𝄂 𝄎 ▏▎▍▌▋ ▊](https://www.facebook.com/Georgien.fr/)
+
+[unicodes_musical](https://github.com/barionleg/Georgien.fr/wiki/unicodes_musical)
 
 [temphica](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)
 
@@ -17,3 +19,5 @@ time/Date [Sun, Mar 29, 2026 – Sun, Oct 25, 2026 France](https://www.google.co
 
 
 <img width="923" height="508" alt="image" src="https://github.com/user-attachments/assets/ad79b20e-1284-4329-974f-ccb33358fdf2" />
+
+
