@@ -12,6 +12,8 @@ time/Date [Sun, Mar 29, 2026 – Sun, Oct 25, 2026 France](https://www.google.co
 
 [unicodes_musical](https://github.com/barionleg/Georgien.fr/wiki/unicodes_musical)
 
+time by temhizza: it a 13 month year and today arrive 3_d month at (1 APRIL 2026, wensday).
+
 [temphica](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)
 
 
