@@ -1,5 +1,7 @@
 [Welcome to the unicodes wiki!](https://github.com/aibolem/unicodes/wiki/)
 
+# unicodes_musical
+
 # ○ [¦](https://toolstud.io/web/charmap.php?encoded=brvbar)
 
 🗼 not [emoji](https://emojidb.org/loup-emojis) 🍃⃝⃤   
