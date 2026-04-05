@@ -1,6 +1,6 @@
 [Welcome to the Georgien.fr wiki!](https://github.com/barionleg/Georgien.fr/wiki/Home/)
 
-©1932 Oldest Code Webb (kodbook) family ComPoSARC.
+©1932 Oldest Code Webb (kodbook) family [ComPoSARC](https://github.com/barionleg/Composunarc/wiki).
 
 the trophy is being returned 
 
