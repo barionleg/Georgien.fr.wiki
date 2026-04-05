@@ -1,5 +1,13 @@
 [Welcome to the Georgien.fr wiki!](https://github.com/barionleg/Georgien.fr/wiki/Home/)
 
+©1932 Oldest Code Webb (kodbook) family ComPoSARC.
+
+the trophy is being returned 
+
+on Physic Chemie d'wÅRdginal (LOMONOSOV's & MENDELEEV's) enad dialect Py_C_ckuü (Русский):  "трофей возвращаются" ...
+
+but on Georgien, HögbÆRgs Hagel Winstitutet's Setkva & Sitkva  enad dialect it be: ნადავლი ბრუნდება ...
+
 [Georgien.fr](https://georgien.fr/index.html)
 
 first steps after 15 years pause:
