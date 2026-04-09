@@ -1,4 +1,4 @@
-# [ellipsecurve by qPi at @d3e-ATOM PrOJEct](https://github.com/barionleg/Atom-d3e/wiki/ellipsecurve/)
+# [ellipsecurve d3e-ATOM PrOJEct](https://github.com/barionleg/Atom-d3e/wiki/ellipsecurve/)
 
 https://codesandbox.io/p/github/barionleg/ellipsecurve/
 
@@ -29,27 +29,27 @@ https://discourse.threejs.org/t/camera-ellipsecurve/32037
 
 # way from:
 
-404
+404 [const curve](https://www.google.com/search?sca_esv=b7f7b592d70e1036&sxsrf=ANbL-n4GDyAmW3CWcx3aw_wKUyfHFtze9Q:1775770956017&q=const+curve+%3D+new+THREE.EllipseCurve(0,+0,+orbitRadius,+orbitRadius,+0,+2+*+Math.PI)%3B&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3sbM0Xv-BZKE_VrZb6-djVhOtEikQxVPaqfTMUjZRiWtc4eIxdwaGq8rf74gkoZQnfxrgsCssjzlM59qezx9pUzuAFmzwcq93I638Tty87WVhlysGhYWN8MX0lrrXO28bBlV3tcRu84kFIeQ2UmEzTA_UdFQ6HQrnb7fK9KFj7T9WyGmrw&sa=X&ved=2ahUKEwiGsKSo3uGTAxWIVaQEHevGGnwQ0pQJegQIDRAB&cshid=1775770962228708&biw=1240&bih=591&dpr=1.5)
 
 ```
 const curve = new THREE.EllipseCurve(0, 0, orbitRadius, orbitRadius, 0, 2 * Math.PI);
 
 ```
 
-377
+377  [goldenAngle](https://www.google.com/search?q=const+goldenAngle+%3D+Math.PI+*+%283+-+Math.sqrt%285%29%29%3B&sca_esv=d1d4a0e44ae05689&sxsrf=ANbL-n4x9CW9CTgLmWXhxnpQSiJxw3TsSA%3A1775774451221&ei=8yrYadubDbyokdUP__yG6Qk&biw=1240&bih=591&ved=0ahUKEwib4faq6-GTAxU8VKQEHX--IZ0Q4dUDCBE&uact=5&oq=const+goldenAngle+%3D+Math.PI+*+%283+-+Math.sqrt%285%29%29%3B&gs_lp=Egxnd3Mtd2l6LXNlcnAiMWNvbnN0IGdvbGRlbkFuZ2xlID0gTWF0aC5QSSAqICgzIC0gTWF0aC5zcXJ0KDUpKTsyBRAAGO8FMggQABiABBiiBDIFEAAY7wUyBRAAGO8FMgUQABjvBUjJCFAAWABwAHgBkAEAmAGWAaABlgGqAQMwLjG4AQPIAQD4AQL4AQGYAgGgAqsBmAMAkgcDMC4xoAeZA7IHAzAuMbgHqwHCBwMzLTHIBw6ACAA&sclient=gws-wiz-serp)
 
 ```
 const goldenAngle = Math.PI * (3 - Math.sqrt(5));
 ```
 
-376
+376  [MATH random](https://www.google.com/search?q=const+angle+%3D+Math.random()+*+Math.PI+*+2%3B&oq=const+angle+%3D+Math.random()+*+Math.PI+*+2%3B&aqs=chrome..69i57.1062j0j4&sourceid=chrome&ie=UTF-8)
 
 ```
 const angle = Math.random() * Math.PI * 2;
 
 ```
 
-352
+352  [Golden ratio](https://www.google.com/search?q=const+theta+%3D+Math.PI+*+(1+%2B+Math.sqrt(5))+*+i%3B&oq=const+theta+%3D+Math.PI+*+(1+%2B+Math.sqrt(5))+*+i%3B&aqs=chrome..69i57.4369j0j1&sourceid=chrome&ie=UTF-8)
 
 ```
 const theta = Math.PI * (1 + Math.sqrt(5)) * i;
@@ -65,4 +65,10 @@ gitbook kodtid {kodтiд who knows d'wÅRdginal Pycckuü = Physic Chemie Ski Р�
 
 ![6_e_Aibolem_AAA_ISOCAUNUC_SI_ARg8_DAP_Golden_Age](https://github.com/user-attachments/assets/b0825709-5236-4489-9880-20ebb5a15bb8)
 
+
+# pulsing atom
+
+https://youtu.be/SYy2RMxNYAU
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/78b670d8-c1c1-4fe4-a004-9ab3377eb2ff" />
 
