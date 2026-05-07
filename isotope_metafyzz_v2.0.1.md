@@ -1,4 +1,4 @@
-[Welcome to the isotope wiki!](https://github.com/composarc/isotope/wiki/Home)
+[Welcome to the isotope_metafyzz_v2.0.1 wiki!](https://github.com/composarc/isotope/wiki/Home)
 
 <img width="150" height="150" alt="georgian-massonery-corner-stamp-cumerruli" src="https://raw.githubusercontent.com/composarc/isotope/7662fcadc92d6e8632f5bd5736c41e5f90ede2b0/_posts/custom-layout-modes/logo_white.svg" />
 
