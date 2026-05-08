@@ -1,4 +1,6 @@
-css_compass
+[css_compass](https://github.com/barionleg/Georgien.fr/wiki/css_compass)
+
+barcode using compass css
 
 
 https://codepen.io/barionleg/pen/JobGwjo
