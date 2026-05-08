@@ -1,5 +1,10 @@
 [Welcome to the NCviewer wiki!](https://github.com/aibolem/NCviewer/wiki/Home/)
 
+2 (two) lifes research, inclusive telescoop_sqtelite data from other planets moon & sun.
+
+I.B.мерич.löv|oviç
+
+
 # nc_file_viewer_
 
 https://nc-viewer.ncnetic.com/
