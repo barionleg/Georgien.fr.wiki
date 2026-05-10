@@ -2,6 +2,9 @@
 
 ## extra link:  https://www.cssportal.com/css-to-stylus
 
+<img width="649" height="240" alt="image" src="https://github.com/user-attachments/assets/be68ad27-9fe3-47de-b13e-6fd65f72f2ab" />
+
+
 barcode using compass css
 
 
