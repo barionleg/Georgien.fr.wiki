@@ -39,3 +39,12 @@ https://codepen.io/barionleg/pen/qEajPEN
 <iframe width="1440" height="1080" frameborder="0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; web-share" allowfullscreen src="https://commons.wikimedia.org/wiki/File:Kosta-Boda_vinglas,_2018.webm?embedplayer=true" />
 
 ```
+
+# [YOUTUBE @Aibolem example](https://www.youtube.com/@Aibolem)
+
+https://youtu.be/UuobWMW9z10
+
+
+<img width="450" height="240" alt="image" src="https://github.com/user-attachments/assets/dc0a1cf0-94e9-427d-a1fd-f85f7cba76d8" />
+
+
