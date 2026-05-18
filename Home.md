@@ -4,6 +4,14 @@ Aufbau im weg ...
 
 lokalt: G:/WEBB_OFFLINE/georgien.fr/One.com_Georgien.fr_server_files/georgien.fr5/about.html
 
+
+lokalt: G:/WEBB_OFFLINE/georgien.fr/One.com_Georgien.fr_server_files/georgien.fr5/about.html
+
+©1932 Oldest Code Webb (kodbook) family [ComPoSARC](https://github.com/barionleg/Composunarc/wiki).
+
+the trophy is being returned 
+
+on Physic Chemie d'wÅRdginal (LOMONOSOV's & MENDELEEV's) enad dialect Py_C_ckuü (Русский):  "трофей возвращаются" ...
 ©1932 Oldest Code Webb (kodbook) family [ComPoSARC](https://github.com/barionleg/Composunarc/wiki).
 
 the trophy is being returned 
@@ -41,6 +49,8 @@ https://codepen.io/barionleg/pen/qEajPEN
 ```
 
 # [YOUTUBE @Aibolem example](https://www.youtube.com/@Aibolem)
+
+## 18 MAY 2026 (first working backup downloaded from the server after webbsite restarted in O© mode)
 
 https://youtu.be/UuobWMW9z10
 
