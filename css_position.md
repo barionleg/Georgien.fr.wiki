@@ -1,1 +1,19 @@
-[css_position](https://www.w3schools.com/css/css_position.asp)
+[css_position](https://github.com/barionleg/Georgien.fr/wiki/css_position)
+
+
+
+https://www.w3schools.com/css/css_position.asp
+
+```
+The [position](https://www.w3schools.com/cssref/pr_class_position.php) property specifies the positioning type for an element.
+
+This property can have one of the following values:
+
+static - This is default. Element is positioned according to the normal document flow
+relative - Element is positioned relative to its normal position in the document flow
+fixed - Element is positioned relative to the viewport
+absolute - Element is positioned relative to the nearest positioned ancestor
+sticky - Element toggles between a relative and fixed position, depending on the scroll position
+Elements are then positioned to their final location with the [top](https://www.w3schools.com/cssref/pr_pos_top.php), [bottom](https://www.w3schools.com/cssref/pr_pos_bottom.php), [left](https://www.w3schools.com/cssref/pr_pos_left.php), and [right](https://www.w3schools.com/cssref/pr_pos_right.php) properties.
+
+```
