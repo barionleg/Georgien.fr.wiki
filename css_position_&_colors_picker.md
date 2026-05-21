@@ -1,4 +1,4 @@
-[css_position](https://github.com/barionleg/Georgien.fr/wiki/css_position)
+[css_position_&_colors_picker](https://github.com/barionleg/Georgien.fr/wiki/css_position_%26_colors_picker/)
 
 
 
