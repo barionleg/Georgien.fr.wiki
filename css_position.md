@@ -16,3 +16,6 @@ absolute - Element is positioned relative to the nearest positioned ancestor
 sticky - Element toggles between a relative and fixed position, depending on the scroll position
 Elements are then positioned to their final location with the [top](https://www.w3schools.com/cssref/pr_pos_top.php), [bottom](https://www.w3schools.com/cssref/pr_pos_bottom.php), [left](https://www.w3schools.com/cssref/pr_pos_left.php), and [right](https://www.w3schools.com/cssref/pr_pos_right.php) properties.
 
+<img width="920" height="880" alt="image" src="https://github.com/user-attachments/assets/a9a2807a-de68-4f5e-89f5-90f7d7d17e33" />
+
+
