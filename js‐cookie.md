@@ -2,6 +2,9 @@
 
 თუმცა ჩვენს ვებბს ჯერ ჯერობით არ ესაჭიროება ქუქისი ...
 
+[Frequently-Asked-Questions FAQ](https://github.com/js-cookie/js-cookie/wiki/Frequently-Asked-Questions)
+
+
 https://barionleg.github.io/js-cookie/test/index.html
 
 ![image](https://github.com/barionleg/js-cookie/assets/102619282/d2760543-6c20-4e45-81c1-13db7930bf1c)
