@@ -19,3 +19,9 @@ Elements are then positioned to their final location with the [top](https://www.
 <img width="920" height="880" alt="image" src="https://github.com/user-attachments/assets/a9a2807a-de68-4f5e-89f5-90f7d7d17e33" />
 
 
+
+http://www.w3schools.com/colors/colors_picker.asp
+
+<img width="920" height="880" alt="image" src="https://github.com/user-attachments/assets/741ba542-fec4-4f8d-aed8-008539ac865b" />
+
+
