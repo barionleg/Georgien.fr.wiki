@@ -4,6 +4,9 @@ Ross128, thursday (torsdygn, torsdag) "21 MAY of 2026"
 
 more relative tid @: https://uoxyc.github.io/temphicad3e.js/temphica.html
 
+why Ross128, or maybe Ross728? because one twentyeight = 1 month or cycle = 28 day x13 times repeating in year 364+1 new years eavs day;
+
+actually we all have own new year evry year, but nobody knows ... nomosapieses (homosapienses), who think they entering somebodys name and it will matter anything? each of them have own, but loosing, because they not respect it, and those own sharm goes to others, more respectfull ones ... 
 
 https://github.com/barionleg/d3eatom/wiki/crystallographic
 
