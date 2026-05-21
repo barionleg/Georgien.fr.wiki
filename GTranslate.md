@@ -1,5 +1,19 @@
 [GTranslate](https://gtranslate.io/): 
 
+# used on [126Y](https://github.com/uoxyc/temphicad3e.js/wiki) Epoque S.Season:
+
+```
+    <footer>
+                                   <!-- GTranslate: https://gtranslate.io/ -->			
+			
+    <div class="gtranslate_wrapper"></div>
+<script>window.gtranslateSettings = {"default_language":"en","native_language_names":true,"detect_browser_language":true,"languages":["en","fr","ka","de","it","ru","es"],"wrapper_selector":".gtranslate_wrapper","flag_size":16,"horizontal_position":"left","vertical_position":"bottom","alt_flags":{"en":"usa"}}</script>
+<script src="https://cdn.gtranslate.net/widgets/latest/fd.js" defer></script>
+
+                                    <!-- end GTranslate: https://gtranslate.io/ --> 
+
+```
+
 
 https://gtranslate.io/
 
