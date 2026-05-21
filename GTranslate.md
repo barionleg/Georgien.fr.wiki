@@ -1,6 +1,6 @@
 [GTranslate](https://gtranslate.io/): 
 
-# used on [126Y](https://github.com/uoxyc/temphicad3e.js/wiki) Epoque S.Season:
+# used on [126Y](https://github.com/uoxyc/temphicad3e.js/wiki) Epoque S.Season, placed within footer:
 
 ```
     <footer>
