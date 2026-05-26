@@ -93,6 +93,92 @@ uR Rcali (Period ირ = .ru ანუ ირ პერიოდ uR.) Radian at
 [<img width="220" height="220" alt="Geostationaryjava3D" src="https://github.com/user-attachments/assets/e97dc78c-ff8a-4134-80f4-b075577d6a70" />
 ](https://en.wikipedia.org/wiki/Geostationary_orbit)
 
+___
+___
+
+# kållan, წყარო:  https://www.w3schools.com/css/tryit.asp?filename=trycss_link
+
+
+```
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* unvisited link */
+a:link {
+  color: red;
+}
+
+/* visited link */
+a:visited {
+  color: green;
+}
+
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
+</style>
+</head>
+<body>
+
+<h1>Style a link depending on state</h1>
+
+<p><a href="default.asp" target="_blank">This is a link</a></p>
+
+<p><b>Note:</b> :hover must come after :link and :visited in order to be effective.</p>
+<p><b>Note:</b> :active must come after :hover in order to be effective.</p>
+
+</body>
+</html>
+
+```
+
+# källan, წყარო: https://www.w3schools.com/css/tryit.asp?filename=trycss_link_all
+
+
+```
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+a {
+  color: hotpink;
+  background-color: yellow;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<h1>Style a link</h1>
+
+<p><a href="default.asp" target="_blank">This is a link</a></p>
+
+</body>
+</html>
+
+```
+
+___
+___
+
+# Red link html
+
+
+# <a href="https://sv.wikipedia.org/wiki/Svenska_alfabetet" target="_blank" style="color:#FF0000;">Å</a>
+
+___
+___
+
+
 ლირიკული გადახვევისა და CSS კოდის განმარტების დასასრული 2026.05.26. Tisdag
 
 'აურორი ბურდღუნუსი'
