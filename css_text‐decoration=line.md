@@ -4,6 +4,8 @@
 
 text-decoration-line
 
+# Syntax
+
 ```
 
 /* Single keyword */
@@ -27,3 +29,9 @@ text-decoration-line: revert-layer;
 text-decoration-line: unset;
 
 ```
+
+
+<img width="531" height="343" alt="image" src="https://github.com/user-attachments/assets/acb557b6-e629-42ad-baa9-03a9755eb645" />
+
+
+text-decoration-line წყარო:  https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-decoration-line
