@@ -55,3 +55,37 @@ a:-webkit-any-link {
 
 ```
 
+
+Things founded by the way at researching the "css_text‐decoration%3Dline" question:
+
+
+https://codepen.io/barionleg/pen/myOBOdL
+
+https://codepen.io/barionleg/full/myOBOdL
+
+<img width="926" height="454" alt="image" src="https://github.com/user-attachments/assets/5a7b64f8-526b-46a1-aa26-75cc8f225b99" />
+
+
+2026.05.26 
+
+In_Deep_end_dance_Day
+
+How became Mediciჼ & gorgeus family In_Dependance "დამმოუკიდაbელი":
+
+მწიგნობარი (📙 книга, 'kinga', mefe = efem), ფერშალი ქალების და ექიმების ბორდოსფერი არტერიული სისხლისფერ დროშიანი რესრუბლიკა [gorgeous](https://en.wiktionary.org/wiki/gorgeous) [stan](https://sv.wikipedia.org/wiki/-stan) = Georgia ([Geospatial](https://en.wiktionary.org/wiki/geospatial) & [Geostationary](https://en.wikipedia.org/wiki/Geostationary_orbit)
+
+ირაკლის ალტერნატიული გენ მოგონებანი ე.წ. ბაბუა ე.წ. ბებია გონებიდან
+
+ორმაგი, ორმხრივი, ორფერი სამედიცინო ჩოქსა აქსალუქსი ჩოხა ახალუხი შიგნიდან ბორდოსფერი, მინდვრის ჰოსპიტალისათვის, რომ თუ მოუწევდათ ოპერაციის ჩატარება, სისხლის წვეთები არ შეტყობოდა ზედ და გარედან თეთრი ლაბორატორიული სამუშაოსათვის ...
+
+[<img width="800" height="598" alt="image" src="https://github.com/user-attachments/assets/49fae6d5-fd51-433f-84d4-5b2450ad5bbc" />
+](https://ka.wikipedia.org/wiki/საქართველოს_დამოუკიდებლობის_დღე)
+
+
+ზემოთაღნიშნული ავტომატურად სცემს პასუხს, თუ რატომ ვართ ყველაზე მორფინისტული რესპუბლიკა. ლეონარდო დე ვინიჩის დროიდან, ყველა ექიმი, მედიცინის მუშაკი, თუ პათოლოგ ანატომი ცდილობდა სხვადასხვა ნივთიერებების კონტროლსა და გაუმჯობესებას, მაგალითად მორფინი თუ იკაკოინი ... მამას ლევანის ლევად = გადარჩენილი ყველაფრის მოყოლა ეკრძალებოდა, გაუხმაურებლობის ხელშეკრულების გამო. თუმცა პარალელურად იქმნებოდა სხვადასხვა სიმბოლოები, მის ბარდიზაინთან ბარელიეფური დიზაინი ანუ სახესთან სახელისთან მიმსგავსებული პარალელები ... ვითარცა ჩვენ ამოგვეცნო მათში ჩვენი ხალხი, თუმცა მათი დამსახურებები წარსულის რიცხვით ქვეყნდებოდა ... ამბობდნენ, რომ 50 წელიწადი იყო განსაიდუმლოების ვადა, ანუ საიდუმლოს გაუქმებისა, თუმცა მე ვფიქრომ ლევოჰარდოს დროს უკვე იყო კომპიუტერები, ყოველშემთხვევაში სპექტრუმ სინკლერის მსგავსი ... ვინაიდან ის გენეტიკურ და უნივერსალურ მოდელზეა აგებული, ისევე, როგორც ჩვენ გახლავართ სამყაროს რუქა, რეპოზიტორები ...
+
+uR Rcali Radian at Geostationary STARGATES & Meteorology 
+
+[<img width="220" height="220" alt="Geostationaryjava3D" src="https://github.com/user-attachments/assets/e97dc78c-ff8a-4134-80f4-b075577d6a70" />
+](https://en.wikipedia.org/wiki/Geostationary_orbit)
+
