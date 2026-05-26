@@ -55,6 +55,35 @@ a:-webkit-any-link {
 
 ```
 
+# /* unvisited link */
+
+
+````
+
+/* unvisited link */
+
+a:link {
+  color: #FF0000;
+}
+
+/* visited link */
+a:visited {
+  color: #551A8B;
+}
+
+/* mouse over link */
+a:hover {
+  color: green;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
+
+
+````
+
 
 Things founded by the way at researching the "css_text‐decoration%3Dline" question:
 
