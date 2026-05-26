@@ -35,3 +35,23 @@ text-decoration-line: unset;
 
 
 text-decoration-line წყარო:  https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-decoration-line
+
+# Where Qestion Began: line 2672
+
+```
+
+/* webkit any link color
+
+a:-webkit-any-link {
+    color: #FFFFFF;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-line: underline;
+    text-decoration-thickness: initial;
+    text-decoration-style: initial;
+    text-decoration-color: initial;
+}
+*/
+
+```
+
