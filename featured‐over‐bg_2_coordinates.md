@@ -42,7 +42,7 @@ I present:
 
 ```
 
-                                                                 usemap=""/>
+                                                                 usemap="#"/>
 
                         <map name="insert_map_name_value">
                         <area href="insert_link" alt="give-a-value" target="_blank" shape="rect" coords="">
