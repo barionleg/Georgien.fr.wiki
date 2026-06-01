@@ -79,7 +79,7 @@ I present:
 
 ___
 
-example given from [index.html](view-source:https://georgien.fr/)
+example given from [index.html](https://georgien.fr/index.html)
 
 20260601 (1_st June, [Childrens Day in many Countries](https://en.wikipedia.org/wiki/Children's_Day) of 126y by Temphiicsa.p)
 
