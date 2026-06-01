@@ -79,6 +79,6 @@ I present:
 
 
 
-example given from index.html
-
+example given from [index.html
+](view-source:https://georgien.fr/)
 
