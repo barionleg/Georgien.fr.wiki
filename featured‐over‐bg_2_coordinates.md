@@ -83,3 +83,12 @@ example given from [index.html](view-source:https://georgien.fr/)
 
 20260601 (1_st June, [Childrens Day in many Countries](https://en.wikipedia.org/wiki/Children's_Day) of 126y by Temphiicsa.p)
 
+
+
+https://www.youtube.com/watch?v=QvcodbRx8kQ
+
+<img width="920" height="540" alt="image" src="https://github.com/user-attachments/assets/0217e596-5436-40ad-a959-90620cf42da2" />
+
+
+
+
