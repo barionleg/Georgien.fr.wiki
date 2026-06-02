@@ -24,7 +24,7 @@ ___
 
 ````
 
-# Angström & *Анgстрёm*  differances on my github & gitbook & it's organisations шikis by шikipediatric family members 
+# Angström & *Анgстрёm* ⟨ reversalt ⟩ термсдна (how? just ask, if you can't Physic Chemie Ski d'wÅRdginal Py_C_Ckuü Русский (племяннИКИ enad Georgian or enad GeoMeteoძialects!) differances on my github & gitbook & it's organisations шikis by шikipediatric family members 
 
 
 <img width="791" height="163" alt="image" src="https://github.com/user-attachments/assets/865a7d98-0bb4-4514-81cd-58e3b56fc099" />
