@@ -24,6 +24,7 @@ ___
 
 ````
 
+# Angström & *Анgстрём* differances on my github & gitbook & it's organisations шikis by шikipediatric family members 
 
 
 <img width="791" height="163" alt="image" src="https://github.com/user-attachments/assets/865a7d98-0bb4-4514-81cd-58e3b56fc099" />
