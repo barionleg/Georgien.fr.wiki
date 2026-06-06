@@ -68,3 +68,5 @@ https://youtu.be/UuobWMW9z10
 <img width="450" height="240" alt="image" src="https://github.com/user-attachments/assets/dc0a1cf0-94e9-427d-a1fd-f85f7cba76d8" />
 
 
+
+₿₳ℛ₽€£₾¥ℳ
