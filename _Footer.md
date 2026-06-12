@@ -6,6 +6,22 @@ Vi gave genuk tid till förrädarna ... på varje nivån, i inner, eller i yttre
 
 Varje förrädaren (men jag tror ej det ord) haft massor av tid för att komma till högg, vems namn de bär  och varför skulle vår enad GrandParants lida för deras affär eller inertitet? 
 
+
+```
+# რაფრად ამოდის მზეიი ☀ ი_რკალი'$₽?
+
+ВÄДЭРСтАхун²ი
+
+## ☔ облачно ⛅ ☁  🌦️ 🌧️ 🌨️ 🌩️ 🌪️ 💧 🌀 🌈 🌂 🥶 ☂️ 💦 ☔ ❄️ 🌁 ☀️ 🌞 😶‍🌫️ ⛅ ⛈️ 🌤️ 🌥️
+
+⛍ АВÆРµიнное ꙔЮ̂ჼꙚ AbAERµih²Ѳჼ
+
+[₽ѤRAglѪჼ ДКㅐიн  ](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)
+
+[symboles math.Pµ© & MÄTRic ∦∦∦∦ ∂ *მ* *∇ ჼabla*, ⟨ ⟩ ... mm](https://fr.wikipedia.org/wiki/Table_de_symboles_mathématiques)
+
+```
+
 Könstitution = (Шёнституция меж половые Отсношения, там нет и речи о науке и что коза стоит тоже самое что корова, или у 🐺 те-же (B) права что у 🐶 ), не гОворя о ЯДЭРщиков, о РиЛотАХ из АВИЯБАР (AвIABAR),  о тОм чтО нიктО не вспåмнили чтО в обычных автомобилях аж два реактора стоят, холодного синтеза ак.бат.🔋 с его Fussion и мОтОР РОтОР ... куда и инжекцируеться расщепленное, до этого обогащённое  топливо ...
 
 Så, varför finns ej 3 arbetsgrupper, för tag & natt arbete? Halva befolkningen söver ej på natten! Då finns ej arbetslöshet heller! 
