@@ -15,3 +15,7 @@ https://barionleg.github.io/grt-cookie-consent/
 ## [css_padding](https://www.w3schools.com/cssref/tryit.php?filename=trycss_padding)
 
 <img width="731" height="352" alt="image" src="https://github.com/user-attachments/assets/31e49b7a-15ed-41d1-9a1d-664371ff8aaa" />
+
+
+https://www.w3schools.com/cssref/pr_padding.php
+
