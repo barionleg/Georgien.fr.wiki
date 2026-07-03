@@ -39,3 +39,10 @@ index-work.html
 
 
 <img width="946" height="540" alt="image" src="https://github.com/user-attachments/assets/bb866ec6-0cef-4715-aa2e-6f869e35f823" />
+
+
+
+# API:  
+
+https://openweathermap.org/api/bulk?collection=current_forecast#hourly
+
