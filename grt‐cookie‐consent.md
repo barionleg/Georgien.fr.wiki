@@ -1,5 +1,6 @@
 [Welcome to the grt-cookie-consent wiki!](https://github.com/barionleg/grt-cookie-consent/wiki/Home/)
 
+same:  https://github.com/barionleg/Georgien.fr/wiki/grt‐cookie‐consent
 
 https://barionleg.github.io/grt-cookie-consent/
 
