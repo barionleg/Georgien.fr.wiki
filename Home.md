@@ -17,7 +17,7 @@ ___
 
 ## the (s.c. "INTELectual property", published at s.c. d'Revolution) trophy is being returned; трофей (т.н. винтелектуальные розданные во время т.н. ДРеволюсии, От СЛова Древо и Люсь по кузеноШведсски; тО есть ДРЕВО 💡 СВЕТА, обычная столба освещения и подобные: 🚦; По большей части этО кристиянизация = околхозывание, после названные как крестьянские, возможно и крестовые походы и.т.п. ИраКоля, якобы в 1783 году создавший вместе с Екатериной ЭкономикаА = АкимОнОК, а т.н. Трактат или Трахтат, этО гОСтСтРАЖЭтАтი = гОСтСтРАх ЗДОРОВЯ) возвращаются; мАmериканский (uS  Su иЛижек иС Си. ) ХехилА (Фруктовик) илижек Ленин, кроме Псевдохима (Псевдоhима) имел и обычное имя, как говорили в тО время данное От МЕФЕ = ЭФЕМ:  КооЛианов (КуЛианов вон АИ Лук; а может и CkooliANoB;)   გატაცებული (ე.წ. "ინტელექტუალური") ქონება ბრუნდება ნელნელა; 
 
-# What you read here, are material for STAR WORdS book: Доплеровская $იНიгРАфиR;
+# What you read here, are material for STAR WORdS book: [Доплеровская $იНიгРАфиR;](https://www.google.com/search?q=doppler+sonography+in+pregnancy&sca_esv=76f5802886e06525&biw=1240&bih=559&sxsrf=APpeQnvr42nNXHcQGWpwITnZKpndmLOu1g%3A1783146790299&ei=JqlIaqTwEfWGkdUPrpjLgQk&oq=Doppler+sonogra&gs_lp=Egxnd3Mtd2l6LXNlcnAiD0RvcHBsZXIgc29ub2dyYSoCCAEyCxAAGIAEGIoFGJECMgUQABiABDIFEAAYgAQyCxAAGIAEGIoFGJECMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAESMtyUMwbWOc1cAJ4AZABAJgBUqABnwOqAQE3uAEByAEA-AEBmAIJoAKEBMICChAAGEcY1gQYsAPCAgoQABiABBiKBRhDmAMAiAYBkAYIkgcBOaAHwiWyBwE3uAfaA8IHBTItNS40yAdPgAgB&sclient=gws-wiz-serp) От Дедушкин (От ДедушкიН Ки НикwудеД;).
 
 ### PINgueeN (🐧 ПингВей) Code ComPoser; maybe COMP ARTTi?  
 
