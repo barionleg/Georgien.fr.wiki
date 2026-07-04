@@ -2,8 +2,12 @@
 
 # [georgien.fr kod webb, მითომდა codeweb_ის ბuდე = ბიდე, მოსიკავები ძედაქალაQი: Q_ueen = ბოჩკა ვინ, ანუ კასრი ღვინო, და Ouenდაც არ გჭირდებოდათ გადაკეთება, და ზოგადად სად არის ჩემი ფრანგული საბუთი? ვინმე П_რეზიდენტი იყენებს? ჰკა ... ](https://georgien.fr/index.html)
 
+თითეული ასო, თიზიკა ხიმიის და საერთოდ ბუნებრივი აღწერის განუყოფელი ნაწილია, ისევე, როგორც ი რკალი. как в [магните](https://www.youtube.com/watch?v=an2Pp2N-Mn8) [электроны](https://www.youtube.com/watch?v=i83sLGRSetE)  перескакивают в подкове
+
+
+
 [<img width="945" height="537" alt="image" src="https://github.com/user-attachments/assets/99a07ca9-55cd-4e6c-bd5d-fad4d687580c" />
-](https://georgien.fr/index.html)
+](https://georgien.fr/index.html)  
 
 Aufbau im weg ...
 
