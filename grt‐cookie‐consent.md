@@ -17,6 +17,7 @@ same:  https://github.com/barionleg/Georgien.fr/wiki/cookie‐consent‐grt
 
 <img width="327" height="17" alt="image" src="https://github.com/user-attachments/assets/68533cfb-284f-4792-ad1e-fb0f26aa3346" />
 
+<br><br><br><br>
 
 https://georgien.fr/index.html
 
