@@ -3,6 +3,21 @@
 same:  https://github.com/barionleg/Georgien.fr/wiki/cookie‐consent‐grt
 
 
+[la méthode de Metropolis (Monte Carlo)](https://fr.wikipedia.org/wiki/Méthode_de_Monte-Carlo) génère ces transitions avec des probabilités suivant une 
+<img width="360" height="180" alt="image" src="https://github.com/user-attachments/assets/4b256c72-23f8-4fc7-8eea-5582e0248bb7" />
+ [distribution de Boltzmann](https://en.wikipedia.org/wiki/Boltzmann_distribution). Used [dynamic background in red black color](https://barionleg.github.io/ising.js/) for [coockies banner](https://github.com/barionleg/grt-cookie-consent/wiki/) based on 
+<img width="159" height="193" alt="image" src="https://github.com/user-attachments/assets/79a8a086-709f-4b92-b0e5-4ea2e548c614" />
+ [Markow chain](https://en.wikipedia.org/wiki/Markov_chain) visualisation with [2d ising-wasm](https://github.com/barionleg/Georgien.fr/wiki/ising_2d_model) 
+
+[dynamic cyclic QR](https://aibolem.github.io/ising_2d_model/qr-automat-v4.html) 
+<img width="180" height="182"  alt="image" src="https://github.com/user-attachments/assets/757ec43b-6ddd-4272-832d-011e6f61b34b" /> based cookie banner, off cource simplyfied .gif background (.css) used in [Georgien.fr](https://georgien.fr/); under weather (VÄdER) banner at buttom  of .html
+
+
+
+
+<img width="327" height="17" alt="image" src="https://github.com/user-attachments/assets/68533cfb-284f-4792-ad1e-fb0f26aa3346" />
+
+
 https://georgien.fr/index.html
 
 <img width="946" height="540" alt="image" src="https://github.com/user-attachments/assets/c0e6c3ad-f2bf-4ca1-a539-47f35a2d598f" />
