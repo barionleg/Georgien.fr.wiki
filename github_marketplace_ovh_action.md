@@ -1,10 +1,11 @@
-[github_marketplace_ovh_action](https://github.com/barionleg/Georgien.fr/wiki/github_marketplace_ovh_action)
+# [github_marketplace_ovh_action](https://github.com/barionleg/Georgien.fr/wiki/github_marketplace_ovh_action)
 
 
-[deploy-to-ovh-hosting](https://github.com/marketplace/actions/deploy-to-ovh-hosting)
+### [deploy-to-ovh-hosting](https://github.com/marketplace/actions/deploy-to-ovh-hosting)
 
 
-OVH Deploy Hosting Action
+# OVH Deploy Hosting Action
+
 A GitHub Action to deploy the contents of a repository to an OVH Hosting Plan (with SSH support)
 
 This GitHub Action works best with the OVH Pro Hosting plan. It might work with other providers if their hosting product meet the reguirements listed below.
