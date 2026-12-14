@@ -1,1 +1,17 @@
-OVH_uoxyc private
+# [OVH_uoxyc private](https://github.com/barionleg/Georgien.fr/wiki/OVH_uoxyc)
+
+Link to jump to my technical revise
+
+[uoxyc technical repository for ovh installed wordpress & playground for Georgien.fr](https://github.com/uoxyc/ovh/)
+
+<img width="847" height="360" alt="image" src="https://github.com/user-attachments/assets/11499a99-7ce2-4530-9f20-9570fd0f0650" />
+
+on image shown non related article just about a TEMPeratuRE, which explains: T = tid (time), E = Energy, M = MAß & mass, P = PressuRE (BAR, BAROMETRE, PSI). T*E*M*P gives Universal TEMPeratuRE upp on particles physic & chemie, used throught SPECTRum it should be a quit universal messure unit, like [temphIicsad3ep.js](https://github.com/barionleg/temphIicsad3ep.js/blob/gh-pages/temphiicsapd3e.js) atomic ЯuHR, based on natural units, mostly from the sky  & wemen's biological data count bio-mechanismes wich I belive 
+<img width="67" height="148" alt="image" src="https://github.com/user-attachments/assets/518aa496-cb19-4c0b-a4af-1415d3ecff30" />
+
+
+
+https://barionleg.github.io/temphIicsad3ep.js/temphiicsap.html
+
+
+https://github.com/barionleg/temphIicsad3ep.js/wiki
