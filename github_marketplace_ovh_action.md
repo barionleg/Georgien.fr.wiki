@@ -70,6 +70,6 @@ Options -Indexes
 # [marketplace?type=actions](https://github.com/marketplace?type=actions)
 
 
-<img width="942" height="533" alt="image" src="https://github.com/user-attachments/assets/07e0bc6c-c40b-4d09-9d0b-07b5f48b0cfe" />
-
+[<img width="942" height="533" alt="image" src="https://github.com/user-attachments/assets/07e0bc6c-c40b-4d09-9d0b-07b5f48b0cfe" />
+](https://github.com/marketplace?query=ovh&type=actions)
 
