@@ -22,4 +22,4 @@ https://barionleg.github.io/temphIicsad3ep.js/temphiicsap.html
 https://github.com/barionleg/temphIicsad3ep.js/wiki
 
 
-[SüR ICAჼ (IRAGΛ вB МÆРЗСКИЙ; ugly 🦉 (uggla) man barionleg (never sleeping code composer junk) & github orgs wich I dedicated to my parents & grandparents untill we mett each other again!)](https://github.com/barionleg/d3eatom/wiki)
+[SüR ICAჼ (IRAGΛ вB МÆРЗСКИЙ; ugly 🦉 (uggla) man barionleg (never sleeping code composer junk) & github orgs wich I dedicated to my parents & grandparents untill we mett each other again! Just like grandpa & grandma or oppa & omma made MÖTT your Qmari = Husband (Q)marmöttan, about killed yung mans at bösestes zeit under 19 talet. With dedicated ქARTELS playng roles of great public persons etc ... I don't want a talk about today )](https://github.com/barionleg/d3eatom/wiki)
